@@ -195,7 +195,7 @@ export default {
       try {
         // axios.get() 发送GET请求到后端接口
         // await 表示：等待请求完成，拿到结果再继续
-        const response = await axios.get('http://localhost:8080/api/resume/info')
+        const response = await axios.get('https://backend-production-2697.up.railway.app/api/resume/info')
 
         // response.data 就是后端返回的JSON数据
         // 赋值给 this.info，Vue会自动更新页面显示
@@ -210,7 +210,7 @@ export default {
     // 获取技能数据
     async fetchSkills() {
       try {
-        const response = await axios.get('http://localhost:8080/api/resume/skills')
+        const response = await axios.get('https://backend-production-2697.up.railway.app/api/resume/skills')
         this.skills = response.data
       } catch (error) {
         console.error('获取技能数据失败:', error)
@@ -220,7 +220,7 @@ export default {
     // 获取工作经历数据
     async fetchExperience() {
       try {
-        const response = await axios.get('http://localhost:8080/api/resume/experience')
+        const response = await axios.get('https://backend-production-2697.up.railway.app/api/resume/experience')
         this.experience = response.data
       } catch (error) {
         console.error('获取工作经历失败:', error)
